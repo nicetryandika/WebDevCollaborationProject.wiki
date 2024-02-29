@@ -1,4 +1,4 @@
-# Wiki Repositori Tugas Kelompok 2 - Course Fullstack Stechoq
+# Wiki Repositori Tugas Kelompok 2
 
 ## Bab 1 - Version Control Git
 
