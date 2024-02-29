@@ -1,4 +1,4 @@
-# Wiki Repositori Tugas Kelompok 2
+# Wiki Repositori Tugas Kelompok
 
 ## Bab 1 - Version Control Git
 
