@@ -16,4 +16,11 @@
 - Melakukan Debugging pada proyek kelompok
 - Presentasi proyek kelompok 2.
 
+**
+
+- Membuat Form dan Halaman Website dengan menerapkan Responsive Web
+- Menggunakan Framework Bootstrap untuk penerapan nya
+- Melakukan Layouting HTML,CSS,JAVASCRIPT pada halaman website
+- Presentasi proyek kelompok 2.
+
 
